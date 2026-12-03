@@ -1,0 +1,14 @@
+{
+  "name": "neowise-candidate-triage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-помощник для разбора входящих заявок (тестовое Neowise)",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
